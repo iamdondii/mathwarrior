@@ -1,0 +1,59 @@
+.math-kingdom-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.game-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.game-header h1 {
+  font-size: 48px;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.game-header p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.game-container {
+  border: 5px solid #FFD700;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  background: black;
+}
+
+.game-footer {
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .game-header h1 {
+    font-size: 32px;
+  }
+
+  .game-header p {
+    font-size: 16px;
+  }
+
+  .game-footer {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
